@@ -1,0 +1,46 @@
+@use "saass:color";
+// Colores principales
+$odooPrimaryBlue: #038aff;
+$odooSecondaryBlue: #161348;
+$odooYellowColor: #febd3d;
+$odooGreenColor: #5acaa6;
+$odooLightGreyColor: #e9ecf1;
+$odooGreyColor: #abaaba;
+$oddGreyFooterColor: #a1aebf;
+$oddGreyLinkColor: #a1aebf;
+$oddGreyLinkColorHover: #717a86;
+$odooLightGreay: #fafbff;
+$odooWhiteColor: #ffffff;
+$odooBlackColor: #000000;
+
+
+// Font Faces
+$font_path : '../fonts/noto_sans_thaana/';
+@font-face {
+    font-family: Noto-Thin;
+    src: url('#{$font-path}/NotoSansThaana-Thin.ttf') format('truetype');
+}
+@font-face {
+    font-family: Noto-Light;
+    src: url('#{$font-path}/NotoSansThaana-Light.ttf') format('truetype');
+}
+@font-face {
+    font-family: Noto-Regular;
+    src: url('#{$font-path}/NotoSansThaana-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family: Noto-Medium;
+    src: url('#{$font-path}/NotoSansThaana-Medium.ttf') format('truetype');
+}
+@font-face {
+    font-family: Noto-SemiBold;
+    src: url('#{$font-path}/NotoSansThaana-SemiBold.ttf') format('truetype');
+}
+@font-face {
+    font-family: Noto-Bold;
+    src: url('#{$font-path}/NotoSansThaana-Bold.ttf') format('truetype');
+}
+@font-face {
+    font-family: Noto-Black;
+    src: url('#{$font-path}/NotoSansThaana-Black.ttf') format('truetype');
+}

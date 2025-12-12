@@ -1,0 +1,94 @@
+// botones generales blanco y azul
+@mixin button-base($bg-color, $text-color: #ffffff, $border-color: $bg-color) {
+        display: inline-block;
+        padding: 1rem 2rem 1rem 2rem !important;
+        border: 1px solid $border-color;
+        border-radius: 5px;
+        background-color: $bg-color;
+        color: $text-color;
+        font-size: .8rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+
+  &:hover {
+        background-color: darken($bg-color, 10%);
+        border-color: darken($border-color, 10%);
+  }
+
+  &:active {
+        background-color: darken($bg-color, 15%);
+        border-color: darken($border-color, 15%);
+  }
+}
+
+@mixin button-base2($bg-color, $text-color: #ffffff, $border-color: $bg-color) {
+        display: inline-block;
+        padding: .8rem 2rem .8rem 2rem !important;
+        border: 1px solid $border-color;
+        border-radius: 5px;
+        background-color: $bg-color;
+        color: $text-color;
+        font-size: .8rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+
+  &:hover {
+        background-color: darken($bg-color, 10%);
+        border-color: darken($border-color, 10%);
+  }
+
+  &:active {
+        background-color: darken($bg-color, 15%);
+        border-color: darken($border-color, 15%);
+  }
+}
+
+// botones con icono
+@mixin btn-icon($bg-color, $text-color: #ffffff, $border-color: $bg-color) {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: $bg-color;
+    color: $text-color;
+    border: 1px solid $border-color;
+    padding: .8rem 2rem .8rem 2rem !important;
+    border-radius: 5px;
+
+    font-size: .8rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.3s ease, transform 0.2s ease;
+
+    i {
+        font-size: 18px;
+    }
+
+    &:hover {
+        background-color: darken($bg-color, 10%);
+        border-color: darken($border-color, 10%);
+        transform: translateY(-2px);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+}
+
+
+// etiqueta emergentes
+@mixin etiqueta-base($bg-color, $text-color: #ffffff, $border-color: $bg-color) {
+        display: inline-block;
+        padding: .4rem .8rem .4rem .8rem !important;
+        border: none;
+        border-radius: 50px;
+        background-color: $bg-color;
+        color: $text-color;
+        font-size: .8rem;
+        font-weight: 600;
+}

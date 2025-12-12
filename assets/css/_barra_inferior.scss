@@ -1,0 +1,22 @@
+// lover bar
+.lowerBarContent {
+    background: $odooSecondaryBlue;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    div:nth-of-type(1) {
+        margin-top: 6%!important;
+        margin-bottom: 6%!important;
+        div {
+            h3 {
+                font-family: Noto-Regular;
+                font-size: 1.1rem;
+                font-weight: 600;
+                color: $odooWhiteColor;
+            }
+            p {
+                color: $odooWhiteColor;
+                font-size: .9rem;
+            }
+        }
+    }
+}

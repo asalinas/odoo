@@ -1,0 +1,305 @@
+//  Media Variables
+// header
+.headerBg {
+    @media screen and (max-width: 767px) {
+        height: 100%;
+        background-image: none;
+        background-position: none;
+        background-repeat: none;
+        background-size: none;
+    }
+}
+
+// Slider
+.hero-wrapper {
+
+}
+
+
+//  main content line 1
+.video-card {
+    @media screen and (max-width: 767px) {
+        position: none!important;
+        width: 60%!important;
+        top: none!important;
+        right: none!important;
+    }
+
+}
+.video-btn {
+    @media screen and (max-width: 767px) {
+        display: none;
+    }
+}
+.projects-card {
+    @media screen and (max-width: 767px) {
+        
+        margin-top: 158%!important;
+        padding: 10px!important;
+        width: 90%!important;
+        left: 0;
+    }
+}
+
+// main content second line {
+#second_line {
+      @media (max-width: 768px) {
+        display: flex;
+        flex-direction: column!important;
+        justify-content: center!important;
+        align-items: none!important;
+        margin-top: 10%;
+        div:nth-of-type(1){
+            h1, h2, h3, h4, h5, h6 {
+                width: 100%;
+                line-height: 35px;
+            }
+            ul {
+                margin-top: 1%;
+            }
+        }
+        div:nth-of-type(2){
+            margin-bottom: 10%!important;
+            img {
+                width: 95%!important;
+                margin-left: 3%!important;
+            }
+        }
+      }
+}
+
+
+// main content third line
+#third_line {
+ 
+  /* Large tablets */
+  @media (max-width: 992px) {
+    h2 {
+      font-size: 1.8rem;
+    }
+
+    .image-group {
+      width: 100px;
+
+      .overlap-image img {
+        width: 45px;
+        height: 45px;
+      }
+
+      .overlap-center { left: 22px; }
+      .overlap-right  { left: 44px; }
+    }
+  }
+
+  /* Tablets & big phones */
+  @media (max-width: 768px) {
+
+    .label_blue {
+        margin-top: 10%;
+    }
+
+    .card {
+        border: solid 2px green;
+        margin-bottom: 1.5rem;
+        width: 100%;
+    }
+    .card:nth-child(1){
+        border: solid 2px purple;
+    }
+
+    .bloque {
+        padding: 2rem !important;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .bloque:last-child {
+        margin-bottom: 10%!important;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      text-align: left;
+    }
+
+    .label_blue,
+    p,
+    span {
+      text-align: left;
+    }
+  }
+
+  /* Mobile phones */
+  @media (max-width: 576px) {
+    .image-group {
+      width: 90px;
+
+      .overlap-image img {
+        width: 40px;
+        height: 40px;
+      }
+
+      .overlap-center { left: 20px; }
+      .overlap-right  { left: 38px; }
+    }
+
+    .bloque {
+      padding: 1.5rem !important;
+    }
+
+    .col-md-6,
+    .col-md-5 {
+      text-align: center;
+    }
+  }
+}
+
+// main content forth line
+#forth_line {
+    @media screen and (max-width: 767px) {
+        div {
+            margin-top: 5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            div:nth-of-type(1) {
+                div {
+                    background: none;
+                }
+            }
+            div:nth-of-type(2) {
+                margin-top: 5%!important;
+                img {
+                    width: 95%!important;
+                    margin: 0 auto!important;
+                }
+            }
+        }
+    }
+}
+
+//L Lower bar
+.lowerBarContent {
+    @media screen and (max-width: 767px) {
+
+        div:nth-of-type(1) {
+            
+            div:nth-child(1) {
+                margin-top: 10%!important;
+            }
+            div:nth-child(2) {
+                margin-right: 0;
+                margin-bottom: 10%;
+            }
+        }
+    }
+}
+
+
+// Awards
+.awards {
+    @media screen and (max-width: 767px) {
+        div {
+            div {
+                div {
+                    div:nth-of-type(1){
+                        margin-top: 0%;
+                    }
+                    div:nth-of-type(2){
+                        margin-bottom: 0%;
+                    }
+                    div:nth-of-type(3){
+                        margin-top: 0%;
+                    }
+                    div:nth-of-type(4){
+                        margin-top: 0%;
+                        margin-bottom: 0%;
+                    }
+                    div:nth-of-type(5){
+                        margin-top: 0%;
+                    }
+                }
+            }
+        }
+        .card_award {
+            width: 45%!important;
+            margin: 0 auto;
+            margin-bottom: 5%!important;
+        }
+    }
+}
+
+// lowerbar 
+.lowerBarContent {
+    width: 96%;
+}
+
+//  Footer
+.footerBg {
+    @media screen and (max-width: 767px) {
+        background: $odooSecondaryBlue;
+        background-image: none;
+        background-position: none;
+        background-size: none;
+        background-repeat: none;
+    }
+}
+footer {
+    @media screen and (max-width: 767px) {
+
+        div:nth-child(3){
+            div {
+                margin-bottom: 2%;
+                img {
+                    width: 110px;
+                    height: auto;
+                }
+                p {
+                    margin-right: 0%!important;
+                }
+            }
+        }
+        div:nth-child(4){
+            div {
+                a {
+                    margin-right: 5%;
+                }
+            }
+        }
+
+        div:nth-child(6){
+            img {
+                width: 150px!important;
+            }
+            div {
+                width: 50%;
+                img {
+                    width: 50px!important;
+                }
+            }
+            div {
+                border: none;
+            }
+        }
+    }
+}
+
+.dotted_connector {
+    @media screen and (max-width: 767px) {
+        display: none;
+    }
+}
+
+// boton in video
+.video-card-2 {
+    @media screen and (max-width: 767px) {
+        button {
+            top: 5%;
+            left: 5%;
+        }
+    }
+}

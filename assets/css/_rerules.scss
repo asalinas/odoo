@@ -1,0 +1,27 @@
+// some rewriting rules from bootstrap 5,3
+.navbar {
+  margin: 0 !important;
+  padding: 0 !important;
+
+  div:nth-of-type(1) {
+    div {
+      form {
+        a:link, a:active, a:visited {
+          color: $odooWhiteColor;
+          text-decoration: none;
+        }
+      }
+    }
+  }
+
+}
+
+// bootstrap navbar icon
+.navbar-light .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+// bootstrap navbar icon
+.navbar-light .navbar-toggler {
+   border: 1px solid $odooWhiteColor;
+}

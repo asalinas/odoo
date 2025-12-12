@@ -1,0 +1,39 @@
+//  Awards
+.awards-header {
+    background: $odooLightGreay;
+    padding-top: 2%;
+}
+.awards {
+    background: $odooLightGreay;
+    padding-bottom: 2%;
+} 
+.award-link {
+    font-family: Noto-SemiBold;
+    text-decoration-line: underline;
+    color: $odooBlackColor;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+    &:hover {
+        color: $oddGreyFooterColor;
+    }
+}
+
+.star_up {
+    color: $odooYellowColor;
+}
+.star_down {
+    color: $oddGreyLinkColor;
+}
+.card_award {
+    width: 300px!important;
+}
+.card_award:hover{
+    -webkit-filter: brightness(80%);
+    -webkit-transition: all 1s ease;
+    -moz-transition: all 1s ease;
+    -o-transition: all 1s ease;
+    -ms-transition: all 1s ease;
+    transition: all 1s ease;
+    cursor: pointer;
+    transform: translateY(-2px);
+}
