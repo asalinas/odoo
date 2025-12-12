@@ -227,10 +227,10 @@ body {
 
 .headerBg {
   background: #038aff;
-  background-image: url("../images/top_bg.jpg");
+  background-image: url("../images/top_bg_small.jpg");
   background-position: bottom;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
   height: 100vh; }
 
 #first_line {
@@ -552,9 +552,9 @@ body {
 
 .footerBg {
   background: #161348;
-  background-image: url("../images/footer_bg.jpg");
+  background-image: url("../images/footer_bg_small.jpg");
   background-position: top;
-  background-size: cover;
+  background-size: contain;
   background-repeat: no-repeat; }
 
 footer section {

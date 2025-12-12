@@ -1,9 +1,9 @@
 //  Header 
 .headerBg {
     background: $odooPrimaryBlue;
-    background-image: url('../images/top_bg.jpg');
+    background-image: url('../images/top_bg_small.jpg');
     background-position: bottom;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
     height: 100vh;
 }

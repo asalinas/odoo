@@ -1,8 +1,8 @@
 .footerBg {
     background: $odooSecondaryBlue;
-    background-image: url('../images/footer_bg.jpg');
+    background-image: url('../images/footer_bg_small.jpg');
     background-position: top;
-    background-size: cover;
+    background-size: contain;
     background-repeat: no-repeat;
 }
 
